@@ -5,12 +5,12 @@ Please see below for detailed information about our project.
 
 # Enhance Uwazi Documentation
 ## About Uwazi
-Uwazi (current version 1.109.2, first release in December 2017) is a MIT-licensed open source database application that allows users to capture, organize and make sense of a set of facts, observations, testimonies, research, documents and more. It is primarily built by software engineers of international nonprofit, HURIDOCS – Human Rights Information and Documentation Systems. Our user base are human rights organizations, and we develop tools and strategies to accommodate the informational and documentation needs of human rights defenders around the globe.
+Uwazi (current version 1.109.2, first release in December 2017) is a MIT-licensed open source database application that allows users to capture, organize and make sense of a set of facts, observations, testimonies, research, documents and more. It is primarily built by software engineers of the international nonprofit, HURIDOCS – Human Rights Information and Documentation Systems. Our user base are human rights organizations, and we develop tools and strategies to accommodate the informational and documentation needs of human rights defenders around the globe.
 
 Our code is available on Github (https://github.com/huridocs/uwazi), and we enthusiastically welcome contributors from around the world. Learn more at https://uwazi.io/. 
 
 ## About this project
-Our tool consists of two different packages: the Uwazi API, a powerful set of endpoints to interact directly with a user’s collection; and the Uwazi CLIENT web application, which provides a GUI to interact with the API, create and interact with the data.
+Our tool consists of two different packages: the Uwazi API, a powerful set of endpoints to interact directly with a user’s collection; and the Uwazi Client web application, which provides a GUI to interact with the API, create and interact with the data.
 
 Our current documentation of the Uwazi Client has mostly been written by the developers in a very technical language. It was mostly aimed to serve as an internal documentation for further development. We now understand that this part of the documentation needs to be addressed to the admin users of collections in order to configure and expand their data possibilities. We have spent a significant amount of time writing this documentation for end users, unifying terms and isolating paths of common procedures within the tool, but it still requires a more thorough structural review from experts in app documentation.
 
