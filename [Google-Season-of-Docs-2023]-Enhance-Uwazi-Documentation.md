@@ -61,7 +61,7 @@ We expect the technical writer to work on this project for 6 months.
 |:-|:---------------|:----------------|:----------------|
 |Technical writer|10,500|10,500|Salary (70%) over a 6-month period|
 |Design & Video documentation|4,500|15,000|Design or screencast support of the guide|
-|TOTAL|15,000|| |
+|TOTAL||15,000||
 
 ## Contact us
 If you wish to apply for this position, please send your CV and a cover letter to jobs@huridocs.org by 14 April 2023. 
