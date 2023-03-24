@@ -59,7 +59,7 @@ We expect the technical writer to work on this project for 6 months.
 ## Project budget
 ||**Amount (USD)**|**Running Total**|**Justification**|
 |:-|:---------------|:----------------|:----------------|
-|Technical writer|10,500|10,5000|Salary (70%) over a 6-month period|
+|Technical writer|10,500|10,500|Salary (70%) over a 6-month period|
 |Design & Video documentation|4,500|15,000|Design or screencast support of the guide|
 |TOTAL|15,000|15,000| |
 
